@@ -1,0 +1,10 @@
+# Dependencias y compilados
+node_modules/
+dist/
+build/
+coverage/
+# Secretos: nunca se suben
+.env
+# Basura del sistema y registros
+*.log
+.DS_Store

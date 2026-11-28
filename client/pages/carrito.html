@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | SisasStore</title>
+    <head>
+  ...
+  <link rel="stylesheet" href="../assets/css/estilos.css">  <!-- Conecta tu CSS externo con el HTML -->
+</head>
+</head>
+<body>
+<header>
+  <h1><a href="../index.html">SisasStore</a></h1>
+
+  <button class="menu-toggle" id="menuToggle" type="button">Menú</button>
+
+  <nav id="menuPrincipal">
+    <ul>
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="login.html">Iniciar sesión</a></li>
+      <li><a href="registrar.html">Crear cuenta</a></li>
+    </ul>
+  </nav>
+
+  <a class="carrito" href="carrito.html">Carrito <span id="contadorCarrito">0</span></a>
+</header>
+
+  <main>
+    <section class="carrito-contenedor" id="paginaCarrito">
+      <h2>Tu Carrito de Compras</h2>
+
+      <!-- Aquí JavaScript dibujará los productos agregados -->
+      <div id="listaCarrito"></div>
+
+      <!-- Resumen del total y botones -->
+      <div class="carrito-resumen" id="resumenCarrito">
+        <p>Total a pagar: <strong id="totalCarrito">$ 0</strong></p>
+        <div class="carrito-acciones">
+          <button type="button" class="boton-secundario" id="btnVaciarCarrito">Vaciar carrito</button>
+          <button type="button" class="btn-principal" id="btnFinalizarCompra">Finalizar compra</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>SisasStore — ⚽ Tu tienda deportiva en línea.</p>
+    
+    <nav>
+      <p>Páginas</p>
+      <a href="../index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="registrar.html">Registro</a>
+    </nav>
+    
+    <nav>
+      <h5>Contacto</h5>
+      <address>
+        <a href="mailto:sisasStore@loMejor.com">sisasStore@loMejor.com</a>
+      </address>
+      <p>&copy; <time datetime="2026">2026</time> SisasStore</p>
+    </nav>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

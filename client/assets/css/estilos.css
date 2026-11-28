@@ -1,0 +1,871 @@
+/* ============================================================
+   1. VARIABLES Y RESET GLOBAL
+   ============================================================ */
+:root {
+  /* Paleta principal */
+  --color-primario: #E11D48;         /* Rojo de marca — botones y acentos */
+  --color-primario-hover: #BE123C;
+  --color-secundario: #1E293B;       /* Azul oscuro — tarjetas y hover */
+  --color-oscuro: #090D16;           /* Fondo del Footer */
+  --color-fondo: #0F172A;            /* Fondo general de la página */
+  --color-texto: #F8FAFC;            /* Texto principal claro */
+  --color-borde: #334155;            /* Bordes suaves */
+  --color-blanco: #FFFFFF;           /* Blanco puro para formularios */
+
+  /* Estados, alertas y accesibilidad */
+  --color-foco: #93C5FD;             /* Contorno de navegación con teclado */
+  --color-error-texto: #B91C1C;      /* Texto de error bajo inputs */
+  --color-error-fondo: #FEE2E2;      /* Fondo alerta de error */
+  --color-error-alerta: #991B1B;     /* Texto alerta de error */
+  --color-exito-fondo: #DCFCE7;      /* Fondo alerta de éxito */
+  --color-exito-texto: #166534;      /* Texto alerta de éxito */
+
+  /* Sombras */
+  --sombra-suave: rgba(0, 0, 0, 0.2);
+  --sombra-media: rgba(0, 0, 0, 0.3);
+  --sombra-fuerte: rgba(0, 0, 0, 0.35);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-foco);
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   2. HEADER Y NAVEGACIÓN
+   ============================================================ */
+header {
+  display: flex;
+  align-items: center;
+  padding: 16px 32px;
+  background: var(--color-secundario);
+  box-shadow: 0 4px 12px var(--sombra-media);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+header h1 a {
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+header nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+header nav a {
+  color: var(--color-texto);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: var(--color-primario);
+}
+
+.menu-toggle {
+  display: none;
+  background: var(--color-primario);
+  color: var(--color-blanco);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.carrito {
+  color: var(--color-texto);
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 16px;
+}
+
+.carrito span {
+  display: inline-block;
+  min-width: 22px;
+  padding: 0 6px;
+  border-radius: 11px;
+  background: var(--color-primario);
+  color: var(--color-texto);
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* ============================================================
+   3. SECCIÓN HERO
+   ============================================================ */
+#hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 80px 24px;
+  gap: 20px;
+  background: linear-gradient(180deg, var(--color-secundario) 0%, var(--color-fondo) 100%);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+#hero a {
+  display: inline-block;
+  background: var(--color-primario);
+  color: var(--color-texto);
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: 2px solid var(--color-primario);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+#hero a:hover {
+  background: var(--color-primario-hover);
+  border-color: var(--color-primario-hover);
+  transform: translateY(-2px);
+}
+
+#hero a:nth-of-type(2) {
+  background: transparent;
+  color: var(--color-texto);
+  border: 2px solid var(--color-borde);
+}
+
+#hero a:nth-of-type(2):hover {
+  border-color: var(--color-primario);
+  color: var(--color-primario);
+  background: var(--sombra-suave);
+}
+
+/* ============================================================
+   4. PRODUCTOS, CATÁLOGO Y TARJETAS
+   ============================================================ */
+#destacados {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 64px 24px;
+  gap: 16px;
+}
+
+#catalogo {
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  width: 100%;
+  margin: 32px auto 0;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--color-secundario);
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px var(--sombra-suave);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-primario);
+  box-shadow: 0 10px 24px var(--sombra-fuerte);
+}
+
+article img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+article button {
+  width: 100%;
+  background: var(--color-primario);
+  color: var(--color-texto);
+  font-weight: 600;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+article button:hover {
+  background: var(--color-primario-hover);
+  transform: translateY(-2px);
+}
+
+#destacados > a {
+  display: inline-block;
+  background: var(--color-primario);
+  color: var(--color-texto);
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#destacados > a:hover {
+  background: var(--color-primario-hover);
+  transform: translateY(-2px);
+}
+
+
+.boton-secundario {
+  display: inline-block;
+  margin-top: 8px;
+  margin-right: 6px;
+  padding: 7px 14px;
+  border: 1px solid var(--color-primario);
+  border-radius: 6px;
+  color: var(--color-primario);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.boton-secundario:hover {
+  background: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+/* Vista de detalle de producto */
+.detalle-contenedor {
+  max-width: 960px;
+  margin: 48px auto;
+  padding: 32px;
+  background: var(--color-secundario);
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--sombra-suave);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.detalle-imagen img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--color-borde);
+}
+
+.detalle-categoria {
+  display: inline-block;
+  background: var(--color-fondo);
+  color: var(--color-primario);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.detalle-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.detalle-precio {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primario);
+  margin-bottom: 16px;
+}
+
+.detalle-descripcion {
+  margin-bottom: 16px;
+  line-height: 1.7;
+}
+
+.detalle-caracteristicas {
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+
+.detalle-caracteristicas li {
+  margin-bottom: 6px;
+}
+
+.detalle-acciones {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.detalle-acciones .btn-principal {
+  background: var(--color-primario);
+  color: var(--color-texto);
+  font-weight: 600;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.detalle-acciones .btn-principal:hover {
+  background: var(--color-primario-hover);
+}
+
+.detalle-acciones .boton-secundario {
+  margin: 0;
+  padding: 11px 20px;
+  font-size: 1rem;
+}
+
+/* ============================================================
+   5. SECCIONES INFORMATIVAS (#about y #como-comprar)
+   ============================================================ */
+#about {
+  max-width: 800px;
+  margin: 48px auto;
+  padding: 40px 32px;
+  text-align: start;
+  background: var(--color-secundario);
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--sombra-suave);
+}
+
+#about h2 {
+  margin-bottom: 16px;
+  color: var(--color-texto);
+  border-left: 4px solid var(--color-primario);
+  padding-left: 12px;
+}
+
+#about p {
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+#about h3 {
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+#about a {
+  color: var(--color-primario);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#about a:hover {
+  color: var(--color-primario-hover);
+  text-decoration: underline;
+}
+
+#como-comprar {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+#como-comprar h2 {
+  text-align: center;
+  margin-bottom: 16px;
+  color: var(--color-primario);
+}
+
+.pasos-compra {
+  padding-left: 24px;
+}
+
+.pasos-compra li {
+  margin-bottom: 8px;
+}
+
+#como-comprar a {
+  color: var(--color-primario);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#como-comprar a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   6. FORMULARIOS UNIFICADOS (Login, Registro, Recuperar, Contacto)
+   ============================================================ */
+.caja-formulario {
+  max-width: 460px;
+  margin: 48px auto;
+  padding: 28px;
+  background: var(--color-blanco);
+  color: var(--color-oscuro);
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px var(--sombra-suave);
+}
+
+.caja-formulario h2 {
+  color: var(--color-primario);
+  margin-bottom: 6px;
+}
+
+.caja-formulario .ayuda {
+  color: var(--color-borde);
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.campo {
+  margin-bottom: 14px;
+}
+
+.campo label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.campo textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: var(--color-primario);
+}
+
+.error-campo {
+  color: var(--color-error-texto);
+  font-size: 0.85rem;
+  min-height: 1.2em;
+  margin-top: 4px;
+}
+
+.caja-formulario button[type="submit"] {
+  width: 100%;
+  background: var(--color-primario);
+  color: var(--color-texto);
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.caja-formulario button[type="submit"]:hover {
+  background: var(--color-secundario);
+}
+
+.mensaje-formulario {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: none;
+  font-size: 0.92rem;
+}
+
+.mensaje-formulario.ok {
+  display: block;
+  background: var(--color-exito-fondo);
+  color: var(--color-exito-texto);
+}
+
+.mensaje-formulario.error {
+  display: block;
+  background: var(--color-error-fondo);
+  color: var(--color-error-alerta);
+}
+
+.caja-formulario .enlace-extra {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+
+.caja-formulario .enlace-extra a {
+  color: var(--color-primario);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.caja-formulario .enlace-extra a:hover {
+  color: var(--color-primario-hover);
+  text-decoration: underline;
+}
+
+/* ============================================================
+   7. PANTALLA DE ERROR (404)
+   ============================================================ */
+.error-pantalla {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 48px 24px;
+  gap: 16px;
+}
+
+.contenedor-emoji {
+font-size: 130px;
+margin-bottom: 20px;
+color: var(--color-primario);
+}
+.error-pantalla h2 {
+font-size: 24px;
+}
+.error-pantalla a {
+color: var(--color-primario);
+text-decoration: none;
+}
+.error-pantalla button {
+background-color: var(--color-primario);
+border: none;
+width: 100%;
+max-width: 150px;
+padding: 8px 16px;
+border-radius: 8px;
+font-size: 14px;
+cursor: pointer;
+color: var(--color-texto);
+transition: background 0.3s ease;
+}
+.error-pantalla a:hover,
+.error-pantalla button:hover {
+color: var(--color-texto);
+background: var(--color-secundario);
+}
+
+/* ============================================================
+8. FOOTER
+============================================================ */
+footer {
+background: var(--color-oscuro);
+color: var(--color-texto);
+border-top: 1px solid var(--color-borde);
+text-align: start;
+gap: 24px;
+padding: 48px 24px;
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+flex-wrap: wrap;
+}
+footer a {
+color: var(--color-texto);
+text-decoration: none;
+transition: color 0.3s ease;
+}
+footer nav {
+display: flex;
+justify-content: center;
+flex-direction: column;
+gap: 12px;
+margin: 12px 0;
+}
+footer nav a:hover {
+color: var(--color-primario);
+}
+footer address {
+font-style: normal;
+text-align: end;
+}
+footer p {
+text-align: end;
+}
+footer h5 {
+margin-bottom: 12px;
+text-align: end;
+font-size: 1rem;
+}
+
+/* ============================================================
+9. ESTILOS DEL CARRITO
+============================================================ */
+.carrito-contenedor {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+/* Tarjeta horizontal del producto */
+.carrito-contenedor .carrito-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  gap: 1.5rem;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1rem;
+  background-color: var(--color-secundario);
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px var(--sombra-suave);
+}
+
+.carrito-contenedor .carrito-item img {
+  width: 95px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 0;
+}
+
+.carrito-item-info {
+  flex: 1;
+}
+
+.carrito-item-info h3 {
+  margin: 0 0 0.4rem 0;
+  color: var(--color-texto);
+}
+
+.carrito-item-info p {
+  margin: 0.2rem 0;
+  color: var(--color-texto);
+  opacity: 0.85;
+}
+
+/* Botón Eliminar compacto */
+.carrito-contenedor .carrito-item button[data-eliminar] {
+  width: auto;
+  padding: 0.6rem 1.2rem;
+  background-color: transparent;
+  color: var(--color-primario);
+  border: 1px solid var(--color-primario);
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.carrito-contenedor .carrito-item button[data-eliminar]:hover {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+.carrito-contenedor .carrito-item button[data-eliminar]:focus-visible,
+.carrito-acciones button:focus-visible {
+  outline: 2px solid var(--color-foco);
+  outline-offset: 2px;
+}
+
+/* Resumen y botones inferiores */
+.carrito-resumen {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--color-borde);
+  text-align: right;
+  color: var(--color-texto);
+}
+
+.carrito-resumen p {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.carrito-acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.carrito-acciones button {
+  width: auto;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Botón Vaciar carrito */
+#btnVaciarCarrito {
+  background-color: transparent;
+  color: var(--color-texto);
+  border: 1px solid var(--color-borde);
+}
+
+#btnVaciarCarrito:hover {
+  background-color: var(--color-secundario);
+  border-color: var(--color-texto);
+}
+
+/* Botón Finalizar compra */
+#btnFinalizarCompra {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: none;
+  box-shadow: 0 4px 12px var(--sombra-media);
+}
+
+#btnFinalizarCompra:hover {
+  background-color: var(--color-primario-hover);
+}
+/* Estado cuando el carrito está vacío */
+.carrito-vacio {
+  background-color: var(--color-secundario);
+  border: 1px dashed var(--color-borde);
+  border-radius: 12px;
+  padding: 3.5rem 1.5rem;
+  margin: 2rem 0;
+  text-align: center;
+  box-shadow: 0 4px 12px var(--sombra-suave);
+}
+
+.carrito-vacio h3 {
+  color: var(--color-texto);
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.carrito-vacio p {
+  color: var(--color-texto);
+  opacity: 0.75;
+  margin-bottom: 1.5rem;
+}
+
+.btn-ir-productos {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px var(--sombra-media);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-ir-productos:hover {
+  background-color: var(--color-primario-hover);
+  transform: translateY(-2px);
+}
+/* ============================================================
+10. RESPONSIVE (Tableta y Móvil)
+============================================================ */
+@media (max-width: 900px) {
+.grid-productos {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (max-width: 600px) {
+header {
+flex-wrap: wrap;
+gap: 12px;
+justify-content: space-between;
+}
+.menu-toggle {
+display: inline-block;
+}
+header nav {
+display: none;
+width: 100%;
+order: 3;
+}
+header nav.abierto {
+display: flex;
+}
+header nav ul {
+flex-direction: column;
+gap: 10px;
+width: 100%;
+text-align: center;
+}
+.grid-productos {
+grid-template-columns: 1fr;
+}
+#about {
+margin: 32px 16px;
+padding: 28px 20px;
+}
+.caja-formulario {
+margin: 32px 16px;
+padding: 24px 20px;
+}
+footer {
+flex-direction: column;
+align-items: center;
+text-align: center;
+}
+footer address,
+footer p,
+footer h5 {
+text-align: center;
+}
+
+  .detalle-contenedor {
+    grid-template-columns: 1fr;
+    margin: 24px 16px;
+    padding: 20px;
+  }
+
+  .detalle-imagen img {
+    height: 240px;
+  }
+  .carrito-contenedor .carrito-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .carrito-acciones {
+    flex-direction: column;
+  }
+
+  .carrito-acciones button,
+  .carrito-contenedor .carrito-item button[data-eliminar] {
+    width: 100%;
+  }
+}

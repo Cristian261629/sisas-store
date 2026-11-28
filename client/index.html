@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SisasStore | Tienda deportiva</title>
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1><a href="index.html">SisasStore</a></h1>
+
+    <button class="menu-toggle" id="menuToggle" type="button">Menú</button>
+
+    <nav id="menuPrincipal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="pages/productos.html">Productos</a></li>
+        <li><a href="pages/contacto.html">Contacto</a></li>
+        <li><a href="pages/login.html">Iniciar sesión</a></li>
+        <li><a href="pages/registrar.html">Crear cuenta</a></li>
+      </ul>
+    </nav>
+
+    <a class="carrito" href="pages/carrito.html">Carrito <span id="contadorCarrito">0</span></a>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h2>Bienvenido a SisasStore</h2>
+      <p>Ropa, tenis, accesorios y suplementos a precios increíbles.</p>
+      <a href="pages/productos.html">Ver productos</a>
+      <a href="#about">Conócenos</a>
+    </section>
+
+    <section id="destacados">
+      <h2>Nuestros Productos</h2>
+      <div class="grid-productos">
+        <article>
+          <img src="assets/img/productos/calzado/AdidasDuramo.webp" alt="Tenis deportivos Adidas Duramo">
+          <h3>Adidas Duramo</h3>
+          <p>Perfectas para running</p>
+          <p><strong>$ 349.900</strong></p>
+          <a class="boton-secundario" href="pages/detalle.html?id=adidas-duramo">Ver detalle</a>
+          <button type="button" data-agregar>Agregar al carrito</button>
+        </article>
+
+        <article>
+          <img src="assets/img/productos/gimnasio/mancuernas10K.webp" alt="Par de mancuernas de 10 kilogramos">
+          <h3>Mancuernas 10K</h3>
+          <p>Excelente agarre</p>
+          <p><strong>$ 180.000</strong></p>
+          <a class="boton-secundario" href="pages/detalle.html?id=mancuernas-10k">Ver detalle</a>
+          <button type="button" data-agregar>Agregar al carrito</button>
+        </article>
+
+        <article>
+          <img src="assets/img/productos/suplementos/creatina.webp" alt="Bote de suplemento Creatine Force sabor fresa">
+          <h3>Creatine Force</h3>
+          <p>Sabor a fresa</p>
+          <p><strong>$ 250.000</strong></p>
+          <a class="boton-secundario" href="pages/detalle.html?id=creatine-force">Ver detalle</a>
+          <button type="button" data-agregar>Agregar al carrito</button>
+        </article>
+      </div>
+      <a href="pages/productos.html">Catálogo</a>
+    </section>
+
+    <section id="como-comprar">
+      <h2>¿Cómo comprar?</h2>
+      <ol class="pasos-compra">
+        <li>Explora el <a href="pages/productos.html">catálogo</a> de productos.</li>
+        <li>Abre el detalle del que te interesa.</li>
+        <li>Presiona «Agregar al carrito» y revisa el contador del menú.</li>
+        <li>Escríbenos desde <a href="pages/contacto.html">Contacto</a> si tienes dudas.</li>
+      </ol>
+    </section>
+
+    <section id="about">
+      <h2>¿Quiénes somos?</h2>
+      <p>
+        SisasStore es una tienda deportiva en la ciudad de Cúcuta.
+        Tenemos lo que necesitas: ropa, zapatos, accesorios y suplementos.
+        Te lo llevamos hasta tu casa con asesoría personalizada y los mejores precios del mercado.
+      </p>
+      <p>+500 Clientes</p>
+      <p>3 años de experiencia</p> 
+      <p>+80 productos disponibles</p>
+      <a href="pages/contacto.html">Conoce más</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>SisasStore — ⚽ Tu tienda deportiva en línea.</p>
+    
+    <nav>
+      <p>Páginas</p>
+      <a href="index.html">Inicio</a>
+      <a href="pages/productos.html">Productos</a>
+      <a href="pages/contacto.html">Contacto</a>
+      <a href="pages/registrar.html">Registro</a>
+    </nav>
+    
+    <nav>
+      <h5>Contacto</h5>
+      <address>
+        <a href="mailto:sisasStore@loMejor.com">sisasStore@loMejor.com</a>
+      </address>
+      <p>&copy; <time datetime="2026">2026</time> SisasStore</p>
+    </nav>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

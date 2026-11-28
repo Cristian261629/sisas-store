@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | SisasStore</title>
+    <head>
+  ...
+  <link rel="stylesheet" href="../assets/css/estilos.css">  <!-- Conecta tu CSS externo con el HTML -->
+</head>
+</head>
+<body>
+<header>
+  <h1><a href="../index.html">SisasStore</a></h1>
+
+  <button class="menu-toggle" id="menuToggle" type="button">Menú</button>
+
+  <nav id="menuPrincipal">
+    <ul>
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="login.html">Iniciar sesión</a></li>
+      <li><a href="registrar.html">Crear cuenta</a></li>
+    </ul>
+  </nav>
+
+  <a class="carrito" href="carrito.html">Carrito <span id="contadorCarrito">0</span></a>
+</header>
+<main>  <!-- Contenido principal y único de la página -->
+
+  <section id="catalogo">  <!-- Sección temática: catálogo destacado -->
+  <h2>Catálogo de productos</h2>  <!-- Título de esta sección -->
+  <p>Ropa, Tenis, accesorios y suplementos a precios increibles.</p>
+  <div class="grid-productos">
+
+<article>  <!-- Contenido independiente y reutilizable: 1 producto -->
+  <img src="../assets/img/productos/deportes/balonTributoLigaBetPlay2026.webp" alt="Balon de futbol Golty Tributo blanco con graficos">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Golty Tributo </h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Balon de futbol #5</p>  <!-- Descripción corta -->
+  <p><strong>$ 399.900</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=golty-tributo">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 2 producto -->
+  <img src="../assets/img/productos/deportes/balonPumaCumbreLibertadores26.jpeg" alt="Balon de futbol puma Cumbre blanco con graficos azules">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Puma Cumbre</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Balon de futbol #5</p>  <!-- Descripción corta -->
+  <p><strong>$ 180.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=puma-cumbre">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/deportes/balonAdidadChampionLeague26-27.jpeg" alt="Balon de futbol Adidas UEFA Champions League 26/27">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Adidas Champions League</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Balon de futbol #5</p>  <!-- Descripción corta -->
+  <p><strong>$ 199.900</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=adidas-champions">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/deportes/balonAdidasTrionda.avif" alt="Balon Adidas Trionda blanco con graficos tricolores">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Trionda WorldCup</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Balon de futbol #5</p>  <!-- Descripción corta -->
+  <p><strong>$ 120.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=trionda-worldcup">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/ropa/camisaColombiaVisitante.jpeg" alt="Camiseta Visitante azul Seleccion Colombia 2026">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Camisa Seleccion Colombia Visitante</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Edicion oficial Mundial 2026</p>  <!-- Descripción corta -->
+  <p><strong>$ 250.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=colombia-visitante">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/ropa/camisaSeleccionColombiaLocal26.webp" alt="Camiseta local Seleccion Colombia 2026">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Camisa Seleccion Colombia Local</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Edicion oficial Mundial 2026</p>  <!-- Descripción corta -->
+  <p><strong>$ 300.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=colombia-local">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/ropa/camisaCucutaDeportivoLocal2026.jpeg" alt="Camiseta local Cucuta Deportivo 2026">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Camisa Cucuta Deportivo Local</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Edicion oficial liga BetPlay 2026</p>  <!-- Descripción corta -->
+  <p><strong>$ 220.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=cucuta-local">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>  <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/ropa/camisaCucutaDeportivoVisitante2026.jpeg" alt="Camiseta visitante blanca Cucuta Deportivo 2026">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Camisa Cucuta Deportivo Visitante</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Edicion oficial liga BetPlay 2026</p>  <!-- Descripción corta -->
+  <p><strong>$ 210.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=cucuta-visitante">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>  <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/ropa/camisaCucutaDeportivoAlternativa2026.jpeg" alt="Camiseta alternativa negra tercera equipacion Cucuta Deportivo 2026">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Camisa Cucuta Deportivo tercera equipacion</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Edicion oficial liga BetPlay 2026</p>  <!-- Descripción corta -->
+  <p><strong>$ 220.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=cucuta-alternativa">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/calzado/AdidasDuramo.webp" alt="tenis deportivos Adidas Duramo 2.0 blancos">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Adidas Duramo</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Comodidad, ligereza y rendimiento diario</p>  <!-- Descripción corta -->
+  <p><strong>$ 260.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=adidas-duramo">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>  <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/calzado/adidasPredatorNegras2026.jpeg" alt="Guayos de fútbol adidas Predator negros con detalles texturizados en el empeine">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Guayos Adidas Predator Negras</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Control total y precisión en cada disparo</p>  <!-- Descripción corta -->
+  <p><strong>$ 320.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=adidas-predator">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/calzado/AirJordanRetroNike.jpeg" alt="Tenis de bota Nike Air Jordan 1 Retro High OG rojos de cuero con logo Swoosh negro">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Tenis Nike Air Jordan Retro Rojos</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Ícono del baloncesto y la cultura urbana</p>  <!-- Descripción corta -->
+  <p><strong>$ 950.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=air-jordan-retro">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/gimnasio/mancuernas10K.webp" alt="Par de mancuernas hexagonales de 10 kilos color negro para entrenamiento de fuerza">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Mancuerna de 10 kg</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Fuerza, resistencia y versatilidad para tus entrenamientos</p>  <!-- Descripción corta -->
+  <p><strong>$ 70.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=mancuernas-10k">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/gimnasio/BarraDominadasDePared.jpg" alt="Barra para dominadas de pared multifunción en acero negro con agarres acolchados">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Barra para Dominadas de Pared</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Entrena espalda, brazos y abdomen en casa</p>  <!-- Descripción corta -->
+  <p><strong>$ 350.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=barra-dominadas">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/gimnasio/bicicletaEstaticaVertical.jpg" alt="Bicicleta fija vertical con asiento acolchado ajustable y sensores de pulso en el manillar y pantalla LCD">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Bicicleta Estática Vertical</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Entrenamiento cardiovascular cómodo y efectivo en casa</p>  <!-- Descripción corta -->
+  <p><strong>$ 730.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=bicicleta-estatica">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/suplementos/creatina.webp" alt="pote de suplemento deportivo de creatina monohidratada pura en polvo micronizada">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Creatine Force Monohidratada Pura</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Más fuerza, potencia y recuperación muscular</p>  <!-- Descripción corta -->
+  <p><strong>$ 180.000</strong></p>  <!-- strong = texto importante (negrita) -->
+   <a class="boton-secundario" href="detalle.html?id=creatine-force">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>  <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/suplementos/quemadorDeGrasaLiquido.jpeg" alt="Botella de quemador de grasa líquido termogénico con tapa dosificadora para control de peso">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Quemador de Grasa Líquido</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Absorción rápida, energía y apoyo metabólico</p>  <!-- Descripción corta -->
+  <p><strong>$ 150.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=quemador-grasa">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>  <!-- type="button": no envía ningún form -->
+</article>
+
+<article>  <!-- Contenido independiente y reutilizable: 3 producto -->
+  <img src="../assets/img/productos/suplementos/proteinaRecuperacionMuscular.jpeg" alt="Tarro de proteína en polvo para recuperación muscular y desarrollo de masa magra">  <!-- alt describe la imagen, no repite el nombre del archivo -->
+  <h3>Proteína para Recuperación Muscular</h3>  <!-- Título del producto, un nivel bajo el h2 de la sección -->
+  <p>Nutrición avanzada para reparar y construir músculo</p>  <!-- Descripción corta -->
+  <p><strong>$ 160.000</strong></p>  <!-- strong = texto importante (negrita) -->
+  <a class="boton-secundario" href="detalle.html?id=proteina-recuperacion">Ver detalle</a>
+  <button type="button" data-agregar>Agregar al carrito</button>   <!-- type="button": no envía ningún form -->
+</article>
+</div>
+</section><!-- Destacados y About van aquí, en el siguiente paso -->
+</main>
+
+  <footer>
+    <p>SisasStore — ⚽ Tu tienda deportiva en línea.</p>
+    
+    <nav>
+      <p>Páginas</p>
+      <a href="../index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="registrar.html">Registro</a>
+    </nav>
+    
+    <nav>
+      <h5>Contacto</h5>
+      <address>
+        <a href="mailto:sisasStore@loMejor.com">sisasStore@loMejor.com</a>
+      </address>
+      <p>&copy; <time datetime="2026">2026</time> SisasStore</p>
+    </nav>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
